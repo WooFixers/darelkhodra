@@ -1,0 +1,176 @@
+{
+  "brand": {
+    "name": "Dar El Khodra",
+    "slogan": "Fraîcheur, confiance et bon prix"
+  },
+  "header": {
+    "homeAria": "Accueil - Dar El Khodra",
+    "cartAria": "Mon panier",
+    "switchTo": "عربي",
+    "switchAria": "Passer en arabe"
+  },
+  "footer": {
+    "contactTitle": "Contactez-nous",
+    "callUs": "Appeler",
+    "whatsappUs": "WhatsApp",
+    "cityLabel": "Ville",
+    "hoursLabel": "Horaires",
+    "linksTitle": "Liens rapides",
+    "b2bLink": "Restaurants, hôtels, riads",
+    "aboutLink": "À propos",
+    "rights": "Tous droits réservés"
+  },
+  "nav": {
+    "home": "Accueil",
+    "b2b": "Espace Pro",
+    "about": "À propos",
+    "cart": "Panier"
+  },
+  "units": {
+    "kg": "kg",
+    "piece": "pièce"
+  },
+  "buttons": {
+    "add": "Ajouter",
+    "back": "Retour",
+    "continueShopping": "Voir les produits",
+    "remove": "Supprimer",
+    "emptyCart": "Vider le panier",
+    "sendWhatsApp": "Envoyer ma commande sur WhatsApp",
+    "retryWhatsApp": "Rouvrir WhatsApp",
+    "submit": "Envoyer ma demande"
+  },
+  "pages": {
+    "home": {
+      "title": "Dar El Khodra — Légumes, fruits et poulet frais",
+      "description": "Légumes, fruits et poulet frais livrés chez vous à Marrakech. Commandez en quelques clics sur WhatsApp.",
+      "heroSubtitle": "Commandez sur WhatsApp. Livraison à {city}.",
+      "heading": "Que voulez-vous commander ?",
+      "b2bTitle": "Restaurant, hôtel ou riad ?",
+      "b2bSubtitle": "Des produits frais chaque jour, livrés à l'heure.",
+      "b2bCta": "Parler à notre équipe",
+      "howTitle": "Comment ça marche ?",
+      "step1": "Choisissez vos produits",
+      "step2": "Vérifiez votre panier",
+      "step3": "Envoyez sur WhatsApp"
+    },
+    "category": {
+      "title": "{name} — Dar El Khodra",
+      "description": "Produits frais de la catégorie {name} chez Dar El Khodra."
+    },
+    "cart": {
+      "title": "Mon panier — Dar El Khodra",
+      "description": "Vérifiez votre commande et envoyez-la sur WhatsApp."
+    },
+    "pro": {
+      "title": "Espace Pro : produits frais pour restaurants et hôtels — Dar El Khodra",
+      "description": "Approvisionnement frais pour restaurants, hôtels, riads et cafés."
+    },
+    "about": {
+      "title": "À propos — Dar El Khodra",
+      "description": "Découvrez Dar El Khodra : qualité, confiance et prix juste."
+    }
+  },
+  "catalog": {
+    "inCart": "Dans le panier : {qty} {unit}",
+    "added": "Ajouté",
+    "emptyCategory": "Aucun produit disponible dans ce rayon pour le moment."
+  },
+  "cart": {
+    "title": "Mon panier",
+    "emptyTitle": "Votre panier est vide",
+    "emptySubtitle": "Choisissez vos légumes, fruits et poulet, puis envoyez votre commande sur WhatsApp.",
+    "confirmEmpty": "Vider tout le panier ?",
+    "confirmYes": "Oui, vider",
+    "confirmCancel": "Annuler",
+    "removedNotice": "Ces produits ne sont plus disponibles et ont été retirés : {names}",
+    "checkoutTitle": "Où livrer votre commande ?",
+    "nameLabel": "Nom complet",
+    "namePlaceholder": "Ex : Amina",
+    "addressLabel": "Adresse de livraison",
+    "addressPlaceholder": "Quartier, rue, numéro, repère...",
+    "noteLabel": "Note (optionnel)",
+    "notePlaceholder": "Ex : livraison après 17h",
+    "thankYouTitle": "Dernière étape !",
+    "thankYouSubtitle": "Dans WhatsApp, appuyez sur Envoyer pour confirmer votre commande. Nous vous répondons très vite.",
+    "didNotOpen": "WhatsApp ne s'est pas ouvert ? Réessayer",
+    "clearAndDone": "J'ai envoyé ma commande",
+    "whatsappHint": "WhatsApp va s'ouvrir avec votre commande déjà écrite. Il vous restera à appuyer sur Envoyer."
+  },
+  "pro": {
+    "heading": "Des produits frais pour votre établissement",
+    "pitch": "Restaurants, hôtels, riads, cafés : nous livrons légumes, fruits et poulet frais chaque jour, avec un service régulier et ponctuel.",
+    "benefits": {
+      "freshness": "Fraîcheur sélectionnée chaque jour",
+      "quality": "Qualité constante toute la semaine",
+      "delivery": "Livraison régulière et à l'heure",
+      "price": "Bon prix et relation de confiance"
+    },
+    "form": {
+      "title": "Parlons de vos besoins",
+      "businessNameLabel": "Nom de l'établissement",
+      "businessNamePlaceholder": "Ex : Restaurant Atlas",
+      "contactNameLabel": "Personne de contact (optionnel)",
+      "contactNamePlaceholder": "Nom complet",
+      "phoneLabel": "Téléphone",
+      "businessTypeLabel": "Type d'activité",
+      "types": {
+        "restaurant": "Restaurant",
+        "hotel": "Hôtel",
+        "riad": "Riad",
+        "cafe": "Café",
+        "other": "Autre"
+      },
+      "messageLabel": "Vos besoins / message",
+      "messagePlaceholder": "Produits habituels, quantités, fréquence de livraison...",
+      "successTitle": "Merci !",
+      "successSubtitle": "Votre demande est bien reçue. Nous vous appelons très vite.",
+      "rateLimitError": "Trop de demandes envoyées récemment. Veuillez patienter quelques minutes."
+    }
+  },
+  "about": {
+    "heading": "À propos de Dar El Khodra",
+    "story": "Dar El Khodra livre chaque jour des légumes, des fruits et du poulet frais, choisis avec soin. Particuliers ou professionnels, commandez simplement sur WhatsApp et recevez chez vous.",
+    "faqHeading": "Questions fréquentes",
+    "faq": {
+      "q1": "Comment commander chez Dar El Khodra à Marrakech ?",
+      "a1": "Choisissez un rayon (Légumes, Fruits ou Volaille), ajoutez vos produits au panier, saisissez votre nom et votre adresse, puis envoyez la commande sur WhatsApp.",
+      "q2": "Quels produits livrez-vous ?",
+      "a2": "Nous livrons chaque jour des légumes frais, des fruits de saison et importés, ainsi que du poulet beldi et découpé.",
+      "q3": "Quels sont les horaires et zones de livraison à Marrakech ?",
+      "a3": "Nous livrons tous les quartiers de Marrakech (Guéliz, Hivernage, Médina, Palmeraie, Targa, Agdal...) tous les jours sauf vendredi, de 9h à 17h.",
+      "q4": "Livrez-vous les restaurants, hôtels et riads ?",
+      "a4": "Oui, nous approvisionnons quotidiennement les professionnels de la restauration et de l'hôtellerie via notre formulaire dédié sur la page Espace Pro.",
+      "q5": "Y a-t-il un paiement en ligne sur le site ?",
+      "a5": "Non, aucun paiement en ligne n'est demandé. Vous envoyez votre liste sur WhatsApp et nous confirmons la livraison directement avec vous."
+    }
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire",
+    "invalidPhone": "Veuillez saisir un numéro de téléphone marocain valide",
+    "generic": "Une erreur est survenue, veuillez réessayer",
+    "notFound": "Page introuvable"
+  },
+  "stepper": {
+    "decrease": "Diminuer la quantité",
+    "increase": "Augmenter la quantité"
+  },
+  "cartBar": {
+    "view": "Voir mon panier"
+  },
+  "productPage": {
+    "metaTitle": "{name} frais livré à {city} — Dar El Khodra",
+    "metaDescription": "Commandez {name} frais à {city} chez Dar El Khodra. Sélection quotidienne et livraison rapide via WhatsApp.",
+    "deliveryNote": "Livraison rapide à {city} — commandez simplement sur WhatsApp.",
+    "unitLabel": "Unité : {unit}",
+    "relatedHeading": "Autres produits du même rayon"
+  },
+  "areaPage": {
+    "metaTitle": "Livraison légumes, fruits et volaille à {area} ({city}) — Dar El Khodra",
+    "metaDescription": "Dar El Khodra livre vos légumes, fruits et volaille frais à domicile à {area}, {city}. Commandez en ligne sur WhatsApp.",
+    "heading": "Livraison à {area} — {city}",
+    "intro": "Nous livrons chaque jour des légumes, fruits et volailles frais dans le quartier {area} à {city}. Choisissez vos produits et envoyez votre commande sur WhatsApp.",
+    "categoriesHeading": "Nos rayons disponibles",
+    "otherAreasHeading": "Autres quartiers livrés à {city}"
+  }
+}
