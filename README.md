@@ -32,6 +32,9 @@ Domain: `https://www.darelkhodra.ma`.
    - `AUTH_SECRET` — a random 32+ character string
    - `NEXT_PUBLIC_SITE_URL` — `https://www.darelkhodra.ma`
    - `NEXT_PUBLIC_GTM_ID` — *(optional)* Google Tag Manager container ID (e.g. `GTM-XXXXXXX`)
+   - `BREVO_API_KEY` — *(optional)* Brevo API key for B2B email notifications
+   - `BREVO_FROM_EMAIL` — *(optional)* verified sender email in Brevo
+   - `BREVO_TO_EMAIL` — *(optional)* recipient email for B2B requests
    - `BLOB_READ_WRITE_TOKEN` — from Vercel Blob Storage
 5. Deploy!
 

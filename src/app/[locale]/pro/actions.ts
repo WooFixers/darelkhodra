@@ -5,6 +5,7 @@ import { db } from "@/db";
 import { b2bRequests } from "@/db/schema";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { b2bSchema } from "@/lib/validation";
+import { sendB2bNotificationEmail } from "@/lib/brevo";
 
 export type B2bActionState = {
   status: "idle" | "success" | "error";
@@ -69,6 +70,16 @@ export async function submitB2bRequest(
       locale: parsed.data.locale,
       handled: false,
     });
+
+    await sendB2bNotificationEmail({
+      businessName: parsed.data.business_name,
+      contactName: parsed.data.contact_name,
+      phone: parsed.data.phone,
+      businessType: parsed.data.business_type,
+      message: parsed.data.message,
+      locale: parsed.data.locale,
+    });
+
     return { status: "success" };
   } catch {
     return { status: "error", errorKey: "generic" };
