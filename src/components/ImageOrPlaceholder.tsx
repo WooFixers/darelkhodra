@@ -33,6 +33,21 @@ const CATEGORY_STYLES: Record<
     iconColor: "text-amber-700",
     Icon: Drumstick,
   },
+  dinde: {
+    bg: "bg-amber-50",
+    iconColor: "text-amber-700",
+    Icon: Drumstick,
+  },
+  miel: {
+    bg: "bg-amber-50",
+    iconColor: "text-amber-600",
+    Icon: ShoppingBasket,
+  },
+  "olives-oeufs-khlii": {
+    bg: "bg-brand-green-50",
+    iconColor: "text-brand-green-700",
+    Icon: ShoppingBasket,
+  },
 };
 
 export function ImageOrPlaceholder({

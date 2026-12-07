@@ -7,7 +7,15 @@ import { categories, products } from "./schema";
 const SEED_CATEGORIES = [
   { slug: "legumes", name_ar: "خضر", name_fr: "Légumes", position: 1 },
   { slug: "fruits", name_ar: "فواكه", name_fr: "Fruits", position: 2 },
-  { slug: "volaille", name_ar: "دجاج", name_fr: "Volaille", position: 3 },
+  { slug: "volaille", name_ar: "دجاج", name_fr: "Poulet", position: 3 },
+  { slug: "dinde", name_ar: "ديك رومي (بيبي)", name_fr: "Dinde", position: 4 },
+  { slug: "miel", name_ar: "عسل", name_fr: "Miel", position: 5 },
+  {
+    slug: "olives-oeufs-khlii",
+    name_ar: "زيتون، بيض وخليع",
+    name_fr: "Olives, Œufs & Khlii",
+    position: 6,
+  },
 ] as const;
 
 type CsvProduct = {
@@ -45,16 +53,20 @@ async function seed() {
   const categoryIds = new Map<string, number>();
 
   for (const cat of SEED_CATEGORIES) {
-    const jpgPath = path.join(
-      process.cwd(),
-      "public",
-      "images",
-      "categories",
-      `${cat.slug}.jpg`
-    );
-    const catImage = fs.existsSync(jpgPath)
-      ? `/images/categories/${cat.slug}.jpg`
-      : null;
+    let catImage: string | null = null;
+    for (const ext of ["webp", "jpg", "png"]) {
+      const p = path.join(
+        process.cwd(),
+        "public",
+        "images",
+        "categories",
+        `${cat.slug}.${ext}`
+      );
+      if (fs.existsSync(p)) {
+        catImage = `/images/categories/${cat.slug}.${ext}`;
+        break;
+      }
+    }
 
     await db
       .insert(categories)
