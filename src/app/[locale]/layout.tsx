@@ -9,6 +9,7 @@ import { routing } from "@/i18n/routing";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CartBar } from "@/components/CartBar";
+import { DeliveryNoticeBanner } from "@/components/DeliveryNoticeBanner";
 import {
   GoogleTagManagerHead,
   GoogleTagManagerNoScript,
@@ -76,6 +77,7 @@ export default async function LocaleLayout({
         <GoogleTagManagerNoScript />
         <NextIntlClientProvider messages={messages}>
           <Header />
+          <DeliveryNoticeBanner />
           <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 pb-24 sm:pb-6">
             {children}
           </main>

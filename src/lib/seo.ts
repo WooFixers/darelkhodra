@@ -69,6 +69,11 @@ export function buildLocalBusinessJsonLd(locale: Locale, areaServed?: string) {
       addressLocality: siteConfig.city[locale],
       addressCountry: "MA",
     },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: siteConfig.geo.latitude,
+      longitude: siteConfig.geo.longitude,
+    },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -80,8 +85,8 @@ export function buildLocalBusinessJsonLd(locale: Locale, areaServed?: string) {
           "Wednesday",
           "Thursday",
         ],
-        opens: "09:00",
-        closes: "17:00",
+        opens: "08:00",
+        closes: "22:00",
       },
     ],
     contactPoint: {

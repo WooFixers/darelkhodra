@@ -3,6 +3,7 @@ import {
   ArrowRight,
   Building2,
   ListChecks,
+  MapPin,
   MessageCircle,
   ShoppingBasket,
 } from "lucide-react";
@@ -43,7 +44,9 @@ export default async function HomePage({
 
   const t = await getTranslations("pages.home");
   const tBrand = await getTranslations("brand");
+  const tFooter = await getTranslations("footer");
   const categories = await getActiveCategories();
+  const whatsappUrl = `https://wa.me/${siteConfig.whatsappNumber}`;
 
   return (
     <div className="space-y-8">
@@ -72,7 +75,50 @@ export default async function HomePage({
           <p className="text-ink/80 text-sm font-semibold sm:text-base">
             {t("heroSubtitle", { city: siteConfig.city[typedLocale] })}
           </p>
+          <div className="mt-1 flex flex-wrap items-center justify-center gap-2.5">
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-brand-green-600 hover:bg-brand-green-700 inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-xs font-extrabold text-white shadow-xs transition-colors sm:text-sm"
+            >
+              <MessageCircle className="size-4" aria-hidden="true" />
+              <span>{tFooter("whatsappUs")}</span>
+            </a>
+            <a
+              href={siteConfig.mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border-brand-green-200 bg-white text-brand-green-800 hover:bg-brand-green-50 inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-xs font-extrabold shadow-xs transition-colors sm:text-sm"
+            >
+              <MapPin className="text-brand-red-600 size-4" aria-hidden="true" />
+              <span>{tFooter("location")}</span>
+            </a>
+          </div>
         </div>
+      </section>
+
+      <section className="from-brand-green-800 to-brand-green-900 rounded-3xl bg-gradient-to-br p-6 text-white shadow-md sm:flex sm:items-center sm:justify-between sm:gap-6 sm:p-7">
+        <div className="flex items-start gap-4">
+          <div className="bg-brand-red-600 flex size-12 shrink-0 items-center justify-center rounded-2xl text-white shadow-xs">
+            <Building2 className="size-6" aria-hidden="true" />
+          </div>
+          <div className="space-y-1">
+            <h2 className="text-lg font-extrabold text-white sm:text-xl">
+              {t("b2bTitle")}
+            </h2>
+            <p className="text-brand-green-100 text-sm leading-relaxed sm:text-base">
+              {t("b2bSubtitle")}
+            </p>
+          </div>
+        </div>
+        <Link
+          href="/pro"
+          className="bg-brand-red-600 hover:bg-brand-red-700 active:bg-brand-red-800 mt-5 inline-flex min-h-12 w-full shrink-0 items-center justify-center gap-2 rounded-xl px-6 text-base font-extrabold text-white shadow-sm transition-colors sm:mt-0 sm:w-auto"
+        >
+          <span>{t("b2bCta")}</span>
+          <ArrowRight className="size-5 rtl:rotate-180" aria-hidden="true" />
+        </Link>
       </section>
 
       <section className="space-y-4">
@@ -120,29 +166,6 @@ export default async function HomePage({
             </li>
           ))}
         </ol>
-      </section>
-
-      <section className="border-brand-green-200 bg-brand-green-50 rounded-2xl border p-5 sm:flex sm:items-center sm:justify-between sm:gap-4">
-        <div className="flex items-start gap-3">
-          <div className="bg-brand-green-600 flex size-11 shrink-0 items-center justify-center rounded-xl text-white">
-            <Building2 className="size-5" aria-hidden="true" />
-          </div>
-          <div>
-            <h2 className="text-brand-green-900 text-base font-extrabold">
-              {t("b2bTitle")}
-            </h2>
-            <p className="text-brand-green-800/85 text-sm">
-              {t("b2bSubtitle")}
-            </p>
-          </div>
-        </div>
-        <Link
-          href="/pro"
-          className="bg-brand-green-700 hover:bg-brand-green-800 mt-4 inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl px-5 text-sm font-bold text-white transition-colors sm:mt-0"
-        >
-          <span>{t("b2bCta")}</span>
-          <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
-        </Link>
       </section>
     </div>
   );

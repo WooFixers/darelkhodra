@@ -59,6 +59,7 @@ function TikTokIcon() {
 export function Footer() {
   const t = useTranslations("footer");
   const tBrand = useTranslations("brand");
+  const tAbout = useTranslations("about");
 
   const socialEntries = [
     {
@@ -80,7 +81,7 @@ export function Footer() {
 
   return (
     <footer className="border-brand-green-100 mt-auto border-t bg-white">
-      <div className="mx-auto grid max-w-5xl gap-8 px-4 py-8 sm:grid-cols-2">
+      <div className="mx-auto grid max-w-5xl gap-8 px-4 py-8 md:grid-cols-3">
         <div className="space-y-3">
           <h2 className="text-brand-green-800 text-base font-bold">
             {t("contactTitle")}
@@ -124,6 +125,22 @@ export function Footer() {
               ))}
             </div>
           ) : null}
+        </div>
+
+        <div className="space-y-3">
+          <h2 className="text-brand-green-800 text-base font-bold">
+            {tAbout("mapTitle")}
+          </h2>
+          <div className="border-brand-green-100 overflow-hidden rounded-2xl border">
+            <iframe
+              src={siteConfig.mapsEmbedUrl}
+              title={tAbout("mapTitle")}
+              className="h-48 w-full border-0"
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
+          </div>
         </div>
       </div>
 

@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { Check, ShoppingBasket } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import { Link } from "@/i18n/routing";
 import type { Locale } from "@/config/site";
 import { formatQuantity } from "@/lib/format";
 import { useCartStore } from "@/store/cart";
@@ -76,21 +75,14 @@ export function ProductCard({
   return (
     <article className="border-brand-green-100 flex flex-col justify-between rounded-2xl border bg-white p-3 shadow-xs">
       <div>
-        <Link href={`/p/${slug}`} className="block">
-          <ImageOrPlaceholder
-            src={image}
-            alt={name}
-            categorySlug={categorySlug}
-            sizes="(max-width: 640px) 50vw, 25vw"
-          />
-        </Link>
+        <ImageOrPlaceholder
+          src={image}
+          alt={name}
+          categorySlug={categorySlug}
+          sizes="(max-width: 640px) 50vw, 25vw"
+        />
         <div className="mt-2.5 flex items-start justify-between gap-2">
-          <Link
-            href={`/p/${slug}`}
-            className="text-ink hover:text-brand-green-800 text-base leading-snug font-bold hover:underline"
-          >
-            {name}
-          </Link>
+          <h2 className="text-ink text-base leading-snug font-bold">{name}</h2>
           <span className="bg-brand-green-50 text-brand-green-800 shrink-0 rounded-lg px-2 py-0.5 text-xs font-semibold">
             {tUnits(unit)}
           </span>

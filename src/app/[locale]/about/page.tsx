@@ -73,11 +73,21 @@ export default async function AboutPage({
         <p className="text-ink/85 text-base leading-relaxed">{t("story")}</p>
       </section>
 
-      <section className="border-brand-green-100 space-y-3 rounded-3xl border bg-white p-6 shadow-xs">
+      <section className="border-brand-green-100 space-y-4 rounded-3xl border bg-white p-6 shadow-xs">
         <h2 className="text-brand-green-800 text-lg font-extrabold">
           {tFooter("contactTitle")}
         </h2>
         <ContactBlock />
+        <div className="border-brand-green-100 overflow-hidden rounded-2xl border">
+          <iframe
+            src={siteConfig.mapsEmbedUrl}
+            title={t("mapTitle")}
+            className="h-72 w-full border-0 sm:h-80"
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+          />
+        </div>
       </section>
 
       <section className="border-brand-green-100 space-y-3 rounded-3xl border bg-white p-6 shadow-xs">

@@ -4,7 +4,12 @@ import { ArrowLeft } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import type { Locale } from "@/config/site";
-import { getActiveProducts, getCategoryBySlug } from "@/db/queries";
+import {
+  getActiveCategories,
+  getActiveProducts,
+  getCategoryBySlug,
+} from "@/db/queries";
+import { CategoryTabs } from "@/components/CategoryTabs";
 import { ProductCard } from "@/components/ProductCard";
 import {
   buildBreadcrumbJsonLd,
@@ -44,7 +49,10 @@ export default async function CategoryPage({
     notFound();
   }
 
-  const products = await getActiveProducts(cat.id);
+  const [allCategories, products] = await Promise.all([
+    getActiveCategories(),
+    getActiveProducts(cat.id),
+  ]);
   const tButtons = await getTranslations("buttons");
   const tCatalog = await getTranslations("catalog");
   const categoryName = typedLocale === "ar" ? cat.name_ar : cat.name_fr;
@@ -61,6 +69,13 @@ export default async function CategoryPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      <CategoryTabs
+        categories={allCategories}
+        activeSlug={cat.slug}
+        locale={typedLocale}
+        homeLabel={tNav("home")}
+      />
+
       <div className="flex items-center gap-3">
         <Link
           href="/"

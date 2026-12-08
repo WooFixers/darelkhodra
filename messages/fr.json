@@ -13,6 +13,7 @@
     "contactTitle": "Contactez-nous",
     "callUs": "Appeler",
     "whatsappUs": "WhatsApp",
+    "location": "Google Maps",
     "cityLabel": "Ville",
     "hoursLabel": "Horaires",
     "linksTitle": "Liens rapides",
@@ -131,6 +132,7 @@
   "about": {
     "heading": "À propos de Dar El Khodra",
     "story": "Dar El Khodra livre chaque jour des légumes, des fruits et du poulet frais, choisis avec soin. Particuliers ou professionnels, commandez simplement sur WhatsApp et recevez chez vous.",
+    "mapTitle": "Localisation de Dar El Khodra sur Google Maps",
     "faqHeading": "Questions fréquentes",
     "faq": {
       "q1": "Comment commander chez Dar El Khodra à Marrakech ?",
@@ -138,7 +140,7 @@
       "q2": "Quels produits livrez-vous ?",
       "a2": "Nous livrons chaque jour des légumes frais, des fruits de saison et importés, ainsi que du poulet beldi et découpé.",
       "q3": "Quels sont les horaires et zones de livraison à Marrakech ?",
-      "a3": "Nous livrons tous les quartiers de Marrakech (Guéliz, Hivernage, Médina, Palmeraie, Targa, Agdal...) tous les jours sauf vendredi, de 9h à 17h.",
+      "a3": "Nous livrons tous les quartiers de Marrakech (Guéliz, Hivernage, Médina, Palmeraie, Targa, Agdal...) tous les jours sauf vendredi, de 8h à 22h.",
       "q4": "Livrez-vous les restaurants, hôtels et riads ?",
       "a4": "Oui, nous approvisionnons quotidiennement les professionnels de la restauration et de l'hôtellerie via notre formulaire dédié sur la page Espace Pro.",
       "q5": "Y a-t-il un paiement en ligne sur le site ?",
@@ -157,6 +159,10 @@
   },
   "cartBar": {
     "view": "Voir mon panier"
+  },
+  "deliveryBanner": {
+    "text": "Disponible tous les jours sauf VENDREDI · Commande 24/24 – Livraison 8h à 22h",
+    "confirm": "Compris"
   },
   "productPage": {
     "metaTitle": "{name} frais livré à {city} — Dar El Khodra",
