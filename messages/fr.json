@@ -99,16 +99,34 @@
     "whatsappHint": "WhatsApp va s'ouvrir avec votre commande déjà écrite. Il vous restera à appuyer sur Envoyer."
   },
   "pro": {
-    "heading": "Des produits frais pour votre établissement",
-    "pitch": "Restaurants, hôtels, riads, cafés : nous livrons légumes, fruits et poulet frais chaque jour, avec un service régulier et ponctuel.",
+    "badge": "Espace Pro — Marrakech",
+    "heading": "Approvisionnement frais quotidien pour votre établissement",
+    "pitch": "Restaurants, hôtels, riads et cafés à Marrakech : nous livrons vos légumes, fruits, poulet, dinde, miel et olives chaque jour avec régularité (8h – 22h, sauf vendredi).",
+    "ctaJump": "Demander un contact Pro",
+    "segmentsTitle": "Nous accompagnons",
+    "segments": {
+      "restaurants": "Restaurants",
+      "hotels": "Hôtels",
+      "riads": "Riads & Maisons d'hôtes",
+      "cafes": "Cafés & Traiteurs"
+    },
+    "benefitsTitle": "Pourquoi choisir Dar El Khodra ?",
     "benefits": {
-      "freshness": "Fraîcheur sélectionnée chaque jour",
-      "quality": "Qualité constante toute la semaine",
-      "delivery": "Livraison régulière et à l'heure",
-      "price": "Bon prix et relation de confiance"
+      "freshness": "Sélection fraîche chaque matin",
+      "quality": "Qualité constante et découpes adaptées à votre cuisine",
+      "delivery": "Livraison fiable partout à Marrakech (8h – 22h)",
+      "price": "Tarifs professionnels justes et relation de confiance"
+    },
+    "catalogTitle": "Nos rayons disponibles pour les pros",
+    "stepsTitle": "Comment démarrer ?",
+    "steps": {
+      "s1": "Indiquez vos besoins via le formulaire ci-dessous",
+      "s2": "Nous vous rappelons dans la journée",
+      "s3": "Livraisons régulières selon le rythme de votre cuisine"
     },
     "form": {
       "title": "Parlons de vos besoins",
+      "subtitle": "Réponse rapide dans la journée — sans engagement.",
       "businessNameLabel": "Nom de l'établissement",
       "businessNamePlaceholder": "Ex : Restaurant Atlas",
       "contactNameLabel": "Personne de contact (optionnel)",

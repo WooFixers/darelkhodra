@@ -69,9 +69,12 @@ export function B2bForm() {
         />
       </div>
 
-      <h2 className="text-brand-green-800 text-lg font-extrabold">
-        {t("title")}
-      </h2>
+      <div className="space-y-1">
+        <h2 className="text-brand-green-800 text-lg font-extrabold sm:text-xl">
+          {t("title")}
+        </h2>
+        <p className="text-ink/75 text-sm font-medium">{t("subtitle")}</p>
+      </div>
 
       {state.status === "error" && state.errorKey ? (
         <div className="border-brand-red-200 bg-brand-red-50 text-brand-red-800 rounded-xl border p-3 text-sm font-semibold">
