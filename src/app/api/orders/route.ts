@@ -6,7 +6,7 @@ import { orders } from "@/db/schema";
 import { checkRateLimit } from "@/lib/rate-limit";
 
 const orderItemSchema = z.object({
-  productId: z.number().int().positive(),
+  productId: z.number().int().nonnegative(),
   slug: z.string().min(1),
   name_ar: z.string().min(1),
   name_fr: z.string().min(1),

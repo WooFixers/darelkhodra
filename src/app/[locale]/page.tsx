@@ -12,6 +12,7 @@ import { Link } from "@/i18n/routing";
 import { siteConfig, type Locale } from "@/config/site";
 import { getActiveCategories } from "@/db/queries";
 import { CategoryCard } from "@/components/CategoryCard";
+import { PackOrderSection } from "@/components/PackOrderSection";
 import {
   buildLocalBusinessJsonLd,
   buildLocaleAlternates,
@@ -56,6 +57,7 @@ export default async function HomePage({
           __html: JSON.stringify(buildLocalBusinessJsonLd(typedLocale)),
         }}
       />
+      <PackOrderSection />
       <section className="border-brand-green-100 from-brand-green-50 rounded-3xl border bg-gradient-to-b to-white px-5 py-5 shadow-xs sm:px-8 sm:py-8">
         <div className="flex flex-col items-center gap-3 text-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
